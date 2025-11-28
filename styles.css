@@ -1,0 +1,34 @@
+@import url("https://fonts.googleapis.com/css2?family=Bungee+Spice&family=Happy+Monkey&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap");
+
+img {
+  height: 140px;
+  border-radius: 10%;
+  padding-top: 10px;
+}
+
+.card {
+  height: 190px;
+  width: 300px;
+  display: flex;
+  margin-top: 50px;
+  margin-right: auto;
+  margin-left: auto;
+  padding: 10px 27px;
+  border: 1px solid none;
+  border-radius: 20px;
+  box-shadow: 0 3px 28px rgba(0, 0, 0, 0.932);
+  font-size: small;
+  border-bottom: 7px solid rgb(218, 60, 113);
+  font-family: "Happy Monkey", system-ui;
+
+  background-color: rgb(50, 155, 216);
+}
+
+.chip {
+  height: 30px;
+  margin-top: 21px;
+}
+
+div {
+  margin: 10px;
+}
